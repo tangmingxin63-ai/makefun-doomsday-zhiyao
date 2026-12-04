@@ -12,7 +12,7 @@ import os
 LINE = (
     "The world ends on Monday, 6 January 2031: the asteroid alert "
     "lands in everyone's inbox over the holidays, the whole species "
-    "marks it read, and nobody is back at a desk in time."
+    "marks it read, and nobody is back at a desk in time to answer it."
 )
 
 
